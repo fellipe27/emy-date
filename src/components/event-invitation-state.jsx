@@ -1,6 +1,6 @@
 const events = [
     {
-        name: 'DOOMSDAY',
+        name: 'CINEMA',
         image: '🎬'
     },
     {
@@ -27,7 +27,7 @@ export function EventInvitationState({ onAdvanceState, data, onChangeData }) {
                 <div className="w-full flex gap-1">
                     {
                         events.map((event, i) => (
-                            <div key={ i } onClick={ () => onChangeData({ event: event.name }) } className={`w-[24%] flex flex-col gap-2 items-center justify-center p-3 border rounded border-white ${selectedEvent == event.name ? 'bg-red-500' : ''}`}>
+                            <div key={ i } onClick={ () => onChangeData({ event: event.name }) } className={`w-[24%] flex flex-col gap-2 items-center justify-center p-3 border rounded border-white cursor-pointer ${selectedEvent == event.name ? 'bg-red-500' : ''}`}>
                                 <span>{ event.image }</span>
                                 <span className="text-xs">{ event.name }</span>
                             </div>
